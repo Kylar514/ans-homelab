@@ -24,3 +24,8 @@ group_ufw_rules:
   - port: '30000:32767'
     proto: udp
     rule: allow
+  # Allow Prometheus node-exporter scrapes between K3s nodes
+  - port: 9100
+    proto: tcp
+    src: '10.0.40.0/24'
+    rule: allow
