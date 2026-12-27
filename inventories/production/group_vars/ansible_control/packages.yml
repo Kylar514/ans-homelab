@@ -7,3 +7,4 @@ group_packages:
   - git
   - python3-hvac
   - python3-kubernetes
+  - prometheus-node-exporter
